@@ -8,4 +8,9 @@
     <AssemblyName>Probe</AssemblyName>
     <RootNamespace>Probe</RootNamespace>
   </PropertyGroup>
+  <ItemGroup>
+    <Compile Remove="Probe.Tests/**" />
+    <Page Remove="Probe.Tests/**" />
+    <None Remove="Probe.Tests/**" />
+  </ItemGroup>
 </Project>
